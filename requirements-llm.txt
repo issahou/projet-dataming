@@ -1,0 +1,6 @@
+# ============================================
+# LLM / NLP Dependencies - DeepSeek & Groq uniquement
+# ============================================
+# Pas besoin de bibliothèques spécifiques : httpx est déjà dans requirements-base.txt
+# tiktoken pour la gestion des tokens (optionnel)
+tiktoken>=0.5.0
